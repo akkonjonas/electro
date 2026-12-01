@@ -5,6 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#060e16">
 <title>Electro JS · Clases animadas</title>
+<link rel="artifact-thumbnail" href="og.png">
+<meta name="description" content="Clases animadas con voz, proyectos monofásicos y trifásicos paso a paso y resúmenes del curso de Electricidad Domiciliaria Cat. III.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Electro JS">
+<meta property="og:title" content="Electro JS · Clases animadas">
+<meta property="og:description" content="Clases con voz, proyectos paso a paso y resúmenes del curso Cat. III. Instalala en tu celular.">
+<meta property="og:url" content="https://akkonjonas.github.io/electro/">
+<meta property="og:image" content="https://akkonjonas.github.io/electro/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Electro JS · Clases animadas: Clases, Proyectos y Resúmenes">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://akkonjonas.github.io/electro/og.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -175,8 +189,40 @@ button:focus-visible{outline:2px solid var(--cy);outline-offset:2px;border-radiu
 .cont .pbar{height:6px}.cont .pbar i{--k:var(--am)}.cont .go{display:inline-flex;margin-top:10px;padding:6px 14px;border-radius:999px;background:var(--am);color:var(--on);font:800 15px 'Barlow Condensed'}
 .rend{display:flex;justify-content:space-between;gap:10px;margin-top:30px}
 
+.hb #rst{width:40px;height:40px;padding:0;display:grid;place-items:center;border-radius:12px}
+#reset{position:fixed;inset:0;z-index:45;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(4px);display:grid;align-items:end;justify-items:center}
+#reset[hidden]{display:none}
+.rs-card{width:100%;max-width:560px;max-height:86vh;overflow:auto;background:var(--panel);border:1.5px solid var(--line);border-bottom:0;border-radius:20px 20px 0 0;padding:16px 18px calc(env(safe-area-inset-bottom) + 18px);animation:pop .35s}
+.rs-h{display:flex;justify-content:space-between;align-items:center}.rs-h b{font:800 24px 'Barlow Condensed'}
+.rs-g{font:800 14px 'Barlow Condensed';color:var(--cy);margin:14px 0 6px}
+#reset label{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 2px;border-bottom:1px solid var(--line);font:600 15px Barlow}
+#reset label span{margin-left:auto;font:700 13px Barlow;color:var(--mut)}
+#reset input{width:20px;height:20px;accent-color:var(--rd)}
+#reset .rs-all{font-weight:800;border-bottom:2px solid var(--line)}
+#rsgo{width:100%;margin:16px 0 0;background:var(--rd);border-color:var(--rd);color:#fff}#rsgo:disabled{opacity:.4}
+.firma{position:relative;display:inline-flex;align-items:center;gap:8px;padding:8px 14px 10px}
+.firma .fz{width:18px;height:18px;fill:var(--am);filter:drop-shadow(0 0 6px var(--am));animation:fzap 3.2s ease-in-out infinite}
+@keyframes fzap{0%,62%,100%{opacity:1;transform:none}66%{opacity:.25;transform:scale(.85)}70%{opacity:1;transform:scale(1.15)}74%{opacity:.4}78%{opacity:1;transform:none}}
+.firma .ft{font:600 14px Barlow;background:linear-gradient(100deg,var(--mut) 0%,var(--mut) 38%,var(--wh) 48%,var(--cy) 52%,var(--mut) 62%,var(--mut) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fshine 3.2s linear infinite}
+.firma .ft b{font-weight:800}
+@keyframes fshine{from{background-position:120% 0}to{background-position:-130% 0}}
+.firma .fl{position:absolute;left:14px;right:14px;bottom:3px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--cy),var(--am),transparent);transform:scaleX(0);animation:fline 3.2s ease-in-out infinite;box-shadow:0 0 8px var(--cy)}
+@keyframes fline{0%{transform:scaleX(0);opacity:0}25%{opacity:1}50%{transform:scaleX(1);opacity:1}80%{opacity:0}100%{transform:scaleX(1);opacity:0}}
+.ver{font:700 12px Barlow;color:var(--mut);opacity:.7}
+#intro .cr .firma .ft{font-size:13px}#intro .cr svg.fz{width:16px;height:16px}
+.rtts{display:flex;gap:6px;flex:none}.rtts .tb{height:36px}
+#rplay{display:inline-flex;align-items:center;gap:6px;padding:0 12px;color:var(--on);background:var(--cy);border-color:var(--cy)}
+#rplay.on{background:var(--am);border-color:var(--am)}
+.rb .rdg{outline:2px solid var(--am);outline-offset:4px;border-radius:8px;background:color-mix(in srgb,var(--am) 12%,transparent)}
+.rb h3.rdg{outline-offset:2px}
+#icta{position:fixed;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 14px);z-index:40;max-width:520px;margin:0 auto;display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center;padding:16px;border-radius:18px;border:2px solid var(--cy);background:var(--panel);box-shadow:0 18px 50px rgba(0,0,0,.45),0 0 24px color-mix(in srgb,var(--cy) 35%,transparent);transform:translateY(140%);transition:transform .5s cubic-bezier(.2,.9,.2,1)}
+#icta.on{transform:none}
+#icta img{width:56px;height:56px;border-radius:14px}
+#icta>div>b{display:block;font:800 21px/1.1 'Barlow Condensed'}#icta .how b{color:var(--wh)}#icta p{margin:3px 0 0;font-size:14px;line-height:1.35;color:var(--mut)}
+#icta .ib{grid-column:1/-1;display:flex;gap:10px}#icta .ib .btn{flex:1;margin:0}
+#icta .how{grid-column:1/-1;margin:0;font-size:14px;line-height:1.45;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--cy) 10%,transparent)}
 /* PRESENTACIÓN 7 s */
-#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;overflow:hidden;background:#060e16;color:#eef6fb;
+#intro{--mut:#7f97a9;--wh:#eef6fb;--cy:#22d3ee;--am:#f59e0b;position:fixed;inset:0;z-index:50;display:grid;place-items:center;overflow:hidden;background:#060e16;color:#eef6fb;
  background-image:linear-gradient(rgba(34,211,238,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.07) 1px,transparent 1px);background-size:28px 28px;animation:inOut 7s linear forwards}
 @keyframes inOut{0%{opacity:0}4%{opacity:1}95%{opacity:1;transform:none}100%{opacity:0;transform:scale(1.04)}}
 #intro .ln{position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,transparent,#22d3ee,transparent);transform:scaleX(0);animation:ln 1.1s .2s cubic-bezier(.6,0,.2,1) forwards;box-shadow:0 0 14px #22d3ee}
@@ -221,16 +267,17 @@ button:focus-visible{outline:2px solid var(--cy);outline-offset:2px;border-radiu
     <div class="chips"><b class="c-cy" style="--k:#22d3ee;animation-delay:4.6s">Clases</b><b style="--k:#f59e0b;animation-delay:4.85s">Proyectos</b><b style="--k:#34d399;animation-delay:5.1s">Resúmenes</b></div>
     <div class="bar"><i></i></div>
   </div>
-  <div class="cr">© Desarrollado por Jonás Silva</div>
+  <div class="cr"><div class="firma" aria-label="© Desarrollado por Jonás Silva"><svg class="fz" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span class="ft">© Desarrollado por <b>Jonás Silva</b></span><i class="fl"></i></div></div>
 </div>
+<aside id="icta" role="dialog" aria-label="Instalar la app" hidden><img src="icon-192.png" alt=""><div><b>Instalá Electro JS Clases</b><p>Abrila desde el inicio del celular, a pantalla completa y sin conexión.</p></div><p class="how" id="ihow" hidden></p><div class="ib"><button class="btn" id="ino">Ahora no</button><button class="btn solid" id="iyes">Instalar</button></div></aside>
 <main id="home">
-  <div class="hdr"><div class="brand">Electro JS</div><div class="hb"><button class="tb" id="inst" hidden>Instalar app</button><button class="tb" id="modo" aria-label="Cambiar a modo claro"></button></div></div>
+  <div class="hdr"><div class="brand">Electro JS</div><div class="hb"><button class="tb" id="inst" hidden>Instalar app</button><button class="tb" id="rst" aria-label="Reiniciar progreso"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button><button class="tb" id="modo" aria-label="Cambiar a modo claro"></button></div></div>
   <h1>Clases <span>animadas</span></h1>
   <p class="lead" id="lead">Cada módulo del curso explicado paso a paso, con voz y dibujos. Tocá la pantalla para pausar. Al final de cada clase hay un repaso de 3 preguntas.</p>
   <div class="seg" role="group" aria-label="Sección"><button data-v="cls" aria-pressed="true">Clases</button><button data-v="proy" aria-pressed="false">Proyectos</button><button data-v="res" aria-pressed="false">Resúmenes</button></div>
   <div id="rsearch" hidden><input id="rq" type="search" placeholder="Buscar en los resúmenes: ID, jabalina, 35 %…" aria-label="Buscar en los resúmenes" autocomplete="off"></div>
   <div id="list"></div>
-  <div class="foot">© Desarrollado por Jonás Silva</div>
+  <div class="foot"><div class="firma" aria-label="© Desarrollado por Jonás Silva"><svg class="fz" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span class="ft">© Desarrollado por <b>Jonás Silva</b></span><i class="fl"></i></div><div class="ver">Versión 1.0</div></div>
 </main>
 
 <section id="player" aria-label="Reproductor de clase">
@@ -251,6 +298,7 @@ button:focus-visible{outline:2px solid var(--cy);outline-offset:2px;border-radiu
 
 <section id="quiz" aria-label="Repaso"></section>
 <section id="reader" aria-label="Resumen"></section>
+<section id="reset" role="dialog" aria-label="Reiniciar progreso" hidden><div class="rs-card"><div class="rs-h"><b>Reiniciar progreso</b><button class="x" id="rsx" aria-label="Cerrar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><p class="qn">Elegí qué querés empezar de nuevo. Se borra hasta dónde llegaste y los repasos.</p><label class="rs-all"><input type="checkbox" id="rsall"> Seleccionar todo</label><div id="rslist"></div><button class="btn solid" id="rsgo" disabled>Reiniciar seleccionados</button></div></section>
 
 <script>
 {
@@ -658,6 +706,34 @@ function speak(t){return t.replace(/I\(B\)/g,'I B').replace(/I\(N\)/g,'I N').rep
  .replace(/\bkVA\b/g,'kilovolt amper').replace(/\bVA\b/g,'volt amper').replace(/\bkWh\b/g,'kilowatt hora').replace(/\bkW\b/g,'kilowatts').replace(/(\d)\s?W\b/g,'$1 watts').replace(/(\d)\s?A\b/g,'$1 amperes').replace(/(\d)\s?V\b/g,'$1 volts').replace(/(\d)\s?mA\b/g,'$1 miliamperes').replace(/(\d)\s?m\b/g,'$1 metros').replace(/%/g,' por ciento').replace(/"/g,'').replace(/[«»]/g,'')}
 /* ---------- presentación de 7 s (no se puede saltear) ---------- */
 document.body.style.overflow='hidden';setTimeout(()=>{const it=document.querySelector('#intro');if(it)it.remove();if(!document.querySelector('#player.on,#reader.on'))document.body.style.overflow=''},7000);
+/* ---------- reiniciar progreso ---------- */
+function openReset(){const g=(t,arr)=>`<div class="rs-g">${t}</div>`+arr.map(a=>`<label><input type="checkbox" data-k="${a.k}" data-id="${a.id}"> ${esc(a.t)}<span>${a.p}</span></label>`).join('');
+ const pc=l=>{const p=prog[l.id]||{};if(p.done)return 'Completa';const tot=l.ch.reduce((a,c)=>a+c.s.length,0);return p.step?Math.round(p.step/tot*100)+' %':'—'};
+ document.querySelector('#rslist').innerHTML=g('CLASES',LESSONS.map(l=>({k:'c',id:l.id,t:l.t,p:pc(l)})))+g('PROYECTOS',PROJL.map(l=>({k:'c',id:l.id,t:l.t,p:pc(l)})))+g('RESÚMENES',RES.map(m=>({k:'r',id:m.id,t:m.n+' · '+m.name,p:RS[m.id]?Math.round(RS[m.id].p*100)+' %':'—'})));
+ document.querySelector('#rsall').checked=false;const go=document.querySelector('#rsgo');go.disabled=true;go.textContent='Reiniciar seleccionados';go.dataset.c='';
+ document.querySelector('#reset').hidden=false}
+document.querySelector('#rst').addEventListener('click',openReset);
+document.querySelector('#rsx').addEventListener('click',()=>document.querySelector('#reset').hidden=true);
+document.querySelector('#reset').addEventListener('click',ev=>{if(ev.target.id==='reset')ev.currentTarget.hidden=true});
+document.querySelector('#reset').addEventListener('change',ev=>{const all=[...document.querySelectorAll('#rslist input')];
+ if(ev.target.id==='rsall')all.forEach(c=>c.checked=ev.target.checked);else document.querySelector('#rsall').checked=all.every(c=>c.checked);
+ const n=all.filter(c=>c.checked).length,go=document.querySelector('#rsgo');go.disabled=!n;go.dataset.c='';go.textContent=n?`Reiniciar ${n} seleccionado${n>1?'s':''}`:'Reiniciar seleccionados'});
+document.querySelector('#rsgo').addEventListener('click',ev=>{const go=ev.currentTarget,sel=[...document.querySelectorAll('#rslist input:checked')];if(!sel.length)return;
+ if(!go.dataset.c){go.dataset.c='1';go.textContent='¿Seguro? Tocá de nuevo para borrar';return}
+ sel.forEach(c=>{if(c.dataset.k==='c')delete prog[c.dataset.id];else{delete RS[c.dataset.id];if(RS._last===c.dataset.id)delete RS._last}});
+ save();saveRS();document.querySelector('#reset').hidden=true;homeList()});
+/* ---------- cartel para instalar ---------- */
+function showCTA(){const st=matchMedia('(display-mode: standalone)').matches||navigator.standalone;if(st)return;
+ let last=0;try{last=+(localStorage.getItem('ejs_cta')||0)}catch(_){}if(Date.now()-last<3*864e5)return;
+ const c=document.querySelector('#icta');c.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>c.classList.add('on')))}
+function hideCTA(save){const c=document.querySelector('#icta');c.classList.remove('on');setTimeout(()=>c.hidden=true,500);if(save)try{localStorage.setItem('ejs_cta',Date.now())}catch(_){}}
+document.querySelector('#ino').addEventListener('click',()=>hideCTA(true));
+document.querySelector('#iyes').addEventListener('click',async()=>{
+ if(instEv){instEv.prompt();let ch=null;try{ch=await instEv.userChoice}catch(_){}instEv=null;document.querySelector('#inst').hidden=true;hideCTA(!ch||ch.outcome!=='accepted');return}
+ const h=document.querySelector('#ihow'),ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+ h.innerHTML=/claude|anthropic/.test(location.hostname)?'Para instalarla, abrí el enlace de la app en <b>Chrome</b> (GitHub Pages) y tocá <b>Instalar</b>.':ios?'En Safari tocá <b>Compartir</b> y después <b>Agregar a inicio</b>.':'En Chrome tocá el menú <b>⋮</b> y después <b>Instalar aplicación</b> (o <b>Agregar a la pantalla principal</b>).';
+ h.hidden=false;document.querySelector('#iyes').textContent='Entendido';document.querySelector('#iyes').onclick=()=>hideCTA(true)});
+setTimeout(showCTA,7400);
 /* ---------- modo claro / oscuro ---------- */
 const SUN='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>',MOON='<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>';
 function setModo(m,keep){document.documentElement.dataset.modo=m;K=PAL[m];try{if(keep)localStorage.setItem('ejs_modo',m)}catch(_){}
@@ -701,7 +777,7 @@ function resList(){const q=($('#rq').value||'').trim().toLowerCase();
  const hl=t=>{const k=t.toLowerCase().indexOf(q);return k<0?esc(t):esc(t.slice(0,k))+'<mark>'+esc(t.slice(k,k+q.length))+'</mark>'+esc(t.slice(k+q.length))};
  $('#list').innerHTML=hits.length?`<p class="qn">${hits.length} resultado${hits.length>1?'s':''}</p>`+hits.slice(0,80).map(h=>`<button class="hit" data-r="${h.mi}" data-s="${h.si}"><small>${esc(h.m.n)} · ${esc(h.m.name)} › ${esc(h.s.t)}</small>${hl(h.t)}</button>`).join(''):'<p class="qn">Sin resultados.</p>'}
 function openRes(mi,si){const m=RES[mi],r=$('#reader');
- r.innerHTML=`<div class="rh"><div class="row1"><button class="x" id="rclose" aria-label="Volver"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><h2><small>MÓDULO ${esc(m.n)}</small>${esc(m.name)}</h2></div><nav class="rnav">${m.s.map((s,i)=>`<a href="#" data-go="${i}">${esc(s.t)}</a>`).join('')}</nav><div class="rbar"><i id="rbi"></i></div></div>
+ r.innerHTML=`<div class="rh"><div class="row1"><button class="x" id="rclose" aria-label="Volver"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><h2><small>MÓDULO ${esc(m.n)}</small>${esc(m.name)}</h2>${synth?`<div class="rtts"><button class="tb" id="rspd" aria-label="Velocidad">${speed}x</button><button class="tb" id="rplay" aria-label="Escuchar el resumen"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>Escuchar</button></div>`:''}</div><nav class="rnav">${m.s.map((s,i)=>`<a href="#" data-go="${i}">${esc(s.t)}</a>`).join('')}</nav><div class="rbar"><i id="rbi"></i></div></div>
  <div class="rb">${m.s.map((s,i)=>`<section id="rs${i}"><h3>${esc(s.t)}</h3><ul>${s.i.map(it=>{if(Array.isArray(it)&&TAG[it[0]]){const[l,c]=TAG[it[0]];return `<li class="tg ${it[0]} c-${c}"><span class="bd">${l}</span>${esc(it[1])}</li>`}const t=itT(it),m=/^([A-ZÁÉÍÓÚÑ0-9 ()/]{3,32}):\s*/.exec(t);return m?`<li><b>${esc(m[1].charAt(0)+m[1].slice(1).toLowerCase())}:</b> ${esc(t.slice(m[0].length))}</li>`:`<li>${esc(t)}</li>`}).join('')}</ul></section>`).join('')}
  <div class="rend">${mi>0?`<button class="btn" data-open="${mi-1}">‹ ${esc(RES[mi-1].n)}</button>`:'<span></span>'}${mi<RES.length-1?`<button class="btn solid" data-open="${mi+1}">Módulo ${esc(RES[mi+1].n)} ›</button>`:''}</div></div>`;
  if(!r.classList.contains('on'))pushNav('resumen');r.classList.add('on');document.body.style.overflow='hidden';r.scrollTop=0;curRes=m.id;RS._last=m.id;saveRS();
@@ -709,20 +785,37 @@ function openRes(mi,si){const m=RES[mi],r=$('#reader');
  else{const sv=RS[m.id];if(sv&&sv.f!=null&&sv.p<1)setTimeout(()=>{r.scrollTop=sv.f*(r.scrollHeight-r.clientHeight)},30)}
  setTimeout(trackRes,60)}
 let curRes=null,rafR=0;
+/* ---------- resúmenes en voz alta ---------- */
+let rq=[],ri=0,rOn=false,rTok=0;
+function rBtn(){const b=$('#rplay');if(!b)return;b.classList.toggle('on',rOn);b.innerHTML=rOn?'<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>Pausar':'<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>Escuchar'}
+function rStop(){rOn=false;rTok++;if(synth)synth.cancel();document.querySelectorAll('.rdg').forEach(e=>e.classList.remove('rdg'));rBtn()}
+function rStart(from){if(!synth)return;stop();const r=$('#reader');rq=[...r.querySelectorAll('.rb h3,.rb li')];
+ if(from==null){const top=r.querySelector('.rh').getBoundingClientRect().bottom;from=Math.max(0,rq.findIndex(e=>e.getBoundingClientRect().bottom>top+8))}
+ ri=from;rOn=true;rBtn();rNext()}
+function rNext(){if(!rOn)return;const my=++rTok;document.querySelectorAll('.rdg').forEach(e=>e.classList.remove('rdg'));
+ if(ri>=rq.length){rStop();return}const el=rq[ri];el.classList.add('rdg');el.scrollIntoView({block:'center',behavior:'smooth'});
+ let t=el.textContent.trim();if(el.tagName==='H3')t='Tema: '+t+'.';else{const bd=el.querySelector('.bd');if(bd)t=bd.textContent.toLowerCase()+': '+t.slice(bd.textContent.length).trim()}
+ const u=new SpeechSynthesisUtterance(speak(t));u.lang=voice?voice.lang:'es-AR';if(voice)u.voice=voice;u.rate=speed;
+ const go=()=>{if(my!==rTok)return;ri++;setTimeout(()=>{if(my===rTok)rNext()},el.tagName==='H3'?250:120)};
+ u.onend=go;u.onerror=ev=>{if(ev.error!=='interrupted'&&ev.error!=='canceled')go()};synth.cancel();synth.speak(u)}
+$('#reader').addEventListener('click',ev=>{
+ if(ev.target.closest('#rplay')){rOn?rStop():rStart();return}
+ const sp=ev.target.closest('#rspd');if(sp){const L=[1,1.25,1.5,2];speed=L[(L.indexOf(speed)+1)%L.length];sp.textContent=speed+'x';const sb=$('#spd');if(sb)sb.textContent=speed+'x';if(rOn){rStart(ri)}return}
+ const it=ev.target.closest('.rb li,.rb h3');if(it&&rOn){rStart(rq.indexOf(it))}});
 function trackRes(){const r=$('#reader');if(!r.classList.contains('on')||!curRes)return;const mx=r.scrollHeight-r.clientHeight,f=mx>0?Math.min(1,r.scrollTop/mx):1,o=RS[curRes]||{p:0};
  const pp=f>.985?1:f;RS[curRes]={f,p:Math.max(o.p||0,pp)};saveRS();const bi=$('#rbi');if(bi)bi.style.width=Math.round(RS[curRes].p*100)+'%'}
 $('#reader').addEventListener('scroll',()=>{cancelAnimationFrame(rafR);rafR=requestAnimationFrame(trackRes)},{passive:true});
 $('#reader').addEventListener('click',ev=>{const g=ev.target.closest('[data-go]');if(g){ev.preventDefault();$('#rs'+g.dataset.go).scrollIntoView({behavior:'smooth',block:'start'});return}
- const o=ev.target.closest('[data-open]');if(o){openRes(+o.dataset.open);return}
+ const o=ev.target.closest('[data-open]');if(o){rStop();openRes(+o.dataset.open);return}
  if(ev.target.closest('#rclose'))backOr(closeRes)});
-function closeRes(){trackRes();$('#reader').classList.remove('on');document.body.style.overflow='';curRes=null;resList()}
+function closeRes(){rStop();trackRes();$('#reader').classList.remove('on');document.body.style.overflow='';curRes=null;resList()}
 $('#rq').addEventListener('input',resList);
 function homeList(){if(view==='res'){document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));$('#rsearch').hidden=false;$('#lead').textContent='Los resúmenes de cada módulo de tu app Electro JS, en limpio: solo conceptos, reglas, normas y fórmulas, sin ejemplos ni ejercicios. Buscá cualquier tema arriba.';resList();return}
  $('#rsearch').hidden=true;const LL=VIEWS();
  $('#lead').textContent=view==='proy'?'Los pasos de tu app Electro JS para armar un proyecto, narrados de punta a punta: qué es cada paso, para qué sirve, cómo se hace y la fórmula. Al final, un repaso del orden de los pasos.':'Cada módulo del curso explicado paso a paso, con voz y dibujos. Tocá la pantalla para pausar. Al final de cada clase hay un repaso de 3 preguntas.';
  document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));
  $('#list').innerHTML=LL.map((l,i)=>{const p=prog[l.id]||{};const tot=l.ch.reduce((a,c)=>a+c.s.length,0);const pct=p.done?100:Math.round((p.step||0)/tot*100);
-  return `<button class="lesson ${cls(l.c)}" data-i="${i}"><span class="mod"><span><small>${l.sub?'PROYECTO':l.mod==='★'?'SÍNTESIS':'MÓDULO'}</small>${l.mod}</span></span><span><b>${l.t}</b><span class="chs">${l.sub?l.sub+' · '+PROJ[l.id==='ptri'?'tri':'mono'].steps.length+' pasos':''}${l.sub?'<br>':''}${l.ch.map(c=>c.n).join(' · ')}</span><span class="pbar"><i style="width:${pct}%"></i></span><span class="meta"><span>${l.ch.length} capítulos · ${tot} escenas</span>${p.done?`<span class="ok">Repaso ${p.best??0}/${l.sub?5:3}</span>`:p.step?`<span>Continuar</span>`:'<span></span>'}</span></span></button>`}).join('')}
+  const dn=!!p.done,pp=dn?100:pct;return `<button class="lesson ${cls(l.c)} ${dn?'leido':''}" data-i="${i}"><span class="mod rp" style="--p:${pp}%;--g:${pp/100}"><span><small>${dn?'✓ LISTO':l.sub?'PROYECTO':l.mod==='★'?'SÍNTESIS':'MÓDULO'}</small>${l.mod}</span></span><span><b>${l.t}</b><span class="chs">${l.sub?l.sub+' · '+PROJ[l.id==='ptri'?'tri':'mono'].steps.length+' pasos':''}${l.sub?'<br>':''}${l.ch.map(c=>c.n).join(' · ')}</span><span class="pbar"><i style="width:${pct}%"></i></span><span class="meta"><span>${l.ch.length} capítulos · ${tot} escenas</span>${p.done?`<span class="ok">✓ Completa · repaso ${p.best??0}/${l.sub?5:3}</span>`:p.step?`<span class="rd">${pct} % · continuar</span>`:'<span></span>'}</span></span></button>`}).join('')}
 homeList();
 $('#list').addEventListener('click',ev=>{const r=ev.target.closest('[data-r]');if(r){openRes(+r.dataset.r,r.dataset.s!=null?+r.dataset.s:null);return}const b=ev.target.closest('.lesson');if(b)openLesson(VIEWS()[+b.dataset.i])});
 document.querySelector('.seg').addEventListener('click',ev=>{const b=ev.target.closest('[data-v]');if(b){view=b.dataset.v;homeList()}});
